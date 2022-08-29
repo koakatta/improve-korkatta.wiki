@@ -1,0 +1,1 @@
+Property is used for adding a method to an attribute to be triggered automatically. property has 3 methods consisting of a getter(@property), setter(@.setter), and deleter(@.deleter).To use property methods have to have the same name and then define which property method is on top.
